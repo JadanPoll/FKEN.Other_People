@@ -1,0 +1,1 @@
+Fringelet projects and ideas that are vibecoded to meet the needs and be helpful to “other” people. Nicely complements my Trace.Orthogonal repo. Hey, so long as you got compute to spare might as well be a friendly neighbourhood ideasman no?
